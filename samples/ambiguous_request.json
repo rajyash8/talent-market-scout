@@ -1,0 +1,163 @@
+{
+  "summary": "Analysis of 42 relevant remote Software Engineer job postings in the USA reveals strong demand led by Canonical and Temporal Technologies. The median disclosed salary is USD 196,000 per year, with Python, Go, and TypeScript standing out as the most prominent technical skills.",
+  "insights": [
+    {
+      "category": "Demand",
+      "finding": "A total of 42 relevant remote job postings for Software Engineers were identified, with Canonical and Temporal Technologies emerging as top hiring employers.",
+      "confidence": "High",
+      "evidence_count": 42,
+      "evidence_ids": [
+        "168805",
+        "168796",
+        "168781",
+        "168527",
+        "168504",
+        "168455",
+        "168453",
+        "168451",
+        "168441",
+        "168438",
+        "168353",
+        "168352",
+        "168215",
+        "168140",
+        "167931",
+        "161726",
+        "161723",
+        "161675",
+        "161667",
+        "161650",
+        "161529",
+        "161168",
+        "160794",
+        "160792",
+        "160721",
+        "159706",
+        "159655",
+        "159641",
+        "159594",
+        "159591",
+        "159590",
+        "159587",
+        "159482",
+        "154857",
+        "154777",
+        "153013",
+        "152630",
+        "150364",
+        "150360",
+        "168444",
+        "168406",
+        "168222"
+      ]
+    },
+    {
+      "category": "Salary",
+      "finding": "Salary disclosures are available for 27 postings, showing a median annual salary of USD 196,000 with a 25th percentile of USD 185,000 and a 75th percentile of USD 233,750.",
+      "confidence": "Medium",
+      "evidence_count": 27,
+      "evidence_ids": [
+        "168805",
+        "168796",
+        "168781",
+        "168504",
+        "168455",
+        "168453",
+        "168451",
+        "168441",
+        "168438",
+        "168353",
+        "168215",
+        "168140",
+        "167931",
+        "161667",
+        "161650",
+        "160794",
+        "160792",
+        "160721",
+        "159706",
+        "159655",
+        "159641",
+        "154857",
+        "154777",
+        "153013",
+        "168444",
+        "168406",
+        "168222"
+      ]
+    },
+    {
+      "category": "Skills",
+      "finding": "Python, Go, and TypeScript are the top required skills across the analyzed postings.",
+      "confidence": "High",
+      "evidence_count": 31,
+      "evidence_ids": [
+        "168805",
+        "168796",
+        "168781",
+        "168527",
+        "168451",
+        "168441",
+        "168438",
+        "168352",
+        "168215",
+        "168140",
+        "161667",
+        "161650",
+        "161168",
+        "160794",
+        "160792",
+        "159706",
+        "159655",
+        "159641",
+        "159594",
+        "159591",
+        "159590",
+        "159587",
+        "159482",
+        "153013",
+        "152630",
+        "150364",
+        "168406",
+        "168222"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "salary_band": "USD 185,000 - USD 233,750",
+    "top_skills": [
+      "Python",
+      "Go",
+      "TypeScript",
+      "React",
+      "Kubernetes",
+      "AWS"
+    ]
+  },
+  "hiring_outlook": {
+    "status": "Competitive",
+    "reason": "High posting volume across multiple active employers combined with competitive salary ranges indicates a robust market for remote Software Engineer talent."
+  },
+  "run_notes": {
+    "questions": [
+      "What specific type of engineer are you looking to hire (e.g., software, mechanical, civil)?",
+      "What is the location or region where this engineer will be working?"
+    ],
+    "answers": [
+      "Software Engineer, USA, Remote, USD"
+    ],
+    "postings_analysed": 42,
+    "retries": 0,
+    "assumptions": [
+      "Jobicy covers remote job postings.",
+      "Results represent a sample, not the full market.",
+      "Regional filters do not establish city-level demand."
+    ],
+    "limitations": [
+      "Jobicy covers remote jobs, not the entire market.",
+      "Posting volume does not establish candidate supply.",
+      "Hiring outlook is a tentative proxy, not a measured time-to-hire prediction."
+    ]
+  }
+}

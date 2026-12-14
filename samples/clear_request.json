@@ -1,0 +1,91 @@
+{
+  "summary": "Analysis of 42 relevant remote Software Engineer positions in the USA reveals strong demand led by Canonical and Temporal Technologies. Compensation data shows a median salary of $196,000 USD with a p25-p75 range of $185,000 to $233,750 USD. Top required technical skills include Python, Go, and TypeScript.",
+  "insights": [
+    {
+      "category": "Demand",
+      "finding": "High demand for remote Software Engineer roles in the USA, with 42 relevant postings analyzed from a fetched count of 50. Top employers include Canonical (8 postings) and Temporal Technologies (6 postings).",
+      "confidence": "High",
+      "evidence_count": 42,
+      "evidence_ids": [
+        "168805",
+        "168796",
+        "168781",
+        "168527",
+        "168504",
+        "168455",
+        "168453",
+        "168451",
+        "168441",
+        "168438"
+      ]
+    },
+    {
+      "category": "Salary",
+      "finding": "Salary data is available across 27 disclosed positions, indicating a median annual salary of $196,000 USD, a 25th percentile of $185,000 USD, and a 75th percentile of $233,750 USD.",
+      "confidence": "Medium",
+      "evidence_count": 27,
+      "evidence_ids": [
+        "168805",
+        "168796",
+        "168781",
+        "168504",
+        "168455",
+        "168453",
+        "168451",
+        "168441",
+        "168438",
+        "168353"
+      ]
+    },
+    {
+      "category": "Skills",
+      "finding": "Python, Go, and TypeScript are the most frequently requested technical skills, appearing in 12, 11, and 8 relevant job descriptions respectively.",
+      "confidence": "Medium",
+      "evidence_count": 31,
+      "evidence_ids": [
+        "168527",
+        "168352",
+        "168140",
+        "161667",
+        "160792",
+        "159641",
+        "159594",
+        "159591",
+        "159590",
+        "159587"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "salary_band": "185000 USD - 233750 USD",
+    "top_skills": [
+      "Python",
+      "Go",
+      "TypeScript",
+      "Kubernetes",
+      "AWS",
+      "React"
+    ]
+  },
+  "hiring_outlook": {
+    "status": "Competitive",
+    "reason": "There is a robust volume of relevant remote postings and active hiring from key technology companies, but the specialized skill requirements such as Go, Python, and Kubernetes make the talent pool competitive."
+  },
+  "run_notes": {
+    "questions": [],
+    "answers": [],
+    "postings_analysed": 42,
+    "retries": 0,
+    "assumptions": [
+      "Jobicy covers remote job postings.",
+      "Results represent a sample, not the full market.",
+      "Regional filters do not establish city-level demand."
+    ],
+    "limitations": [
+      "Jobicy covers remote jobs, not the entire market.",
+      "Posting volume does not establish candidate supply.",
+      "Salary disclosure rate is partial (27 out of 42 relevant jobs)."
+    ]
+  }
+}
